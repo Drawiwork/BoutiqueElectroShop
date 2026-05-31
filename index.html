@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accueil</title>
+    <link href="style.css" rel="stylesheet" />
+    <!-- ✅ Style Interne -->
+    <style>
+      .liste-section { max-width: 800px; margin: 0 auto 30px auto; text-align: left; padding: 0 40px; }
+      .liste-section h3 { color: #007bff; margin: 15px 0 8px 0; }
+      .liste-section ol, .liste-section ul.avantages { padding-left: 20px; }
+      .liste-section ol li, .liste-section ul.avantages li { display: list-item; color: #222; font-size: 0.95em; margin: 4px 0; }
+      .liste-section dl dt { font-weight: bold; color: #0055aa; margin-top: 8px; }
+      .liste-section dl dd { margin-left: 20px; font-style: italic; color: #555; font-size: 0.9em; }
+      table.tarifs { width: 90%; max-width: 700px; margin: 20px auto; border-collapse: collapse; background: white; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden; }
+      table.tarifs thead { background-color: #007bff; color: white; }
+      table.tarifs th, table.tarifs td { padding: 10px 16px; text-align: center; border-bottom: 1px solid #e0e0e0; font-size: 0.9em; }
+      .welcome-banner { background: #e8f4ff; border-left: 4px solid #007bff; padding: 10px 20px; margin: 15px auto; max-width: 700px; border-radius: 6px; color: #0055aa; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img id="logo" src="image/logo.jpg" alt="Logo ElectroShop" />
+      <h1>Bienvenue dans notre Boutique</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Produits</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <mark>
+      >🔥 Promotion spéciale : -30% sur tous les articles ! 🛍️ Nouveaux produits
+      disponibles cette semaine ! 🚚 Livraison gratuite dès 150d d’achat ! 🎁
+      Cadeaux exclusifs pour les 100 premiers clients ! 💬 Contactez-nous pour
+      toute question !
+    </mark>
+    <!-- ✅ getElementById cible cet élément -->
+    <div class="welcome-banner" id="welcome-msg">Bienvenue sur ElectroShop ! Découvrez nos offres exclusives.</div>
+
+    <section>
+      <h2>À propos de notre boutique</h2>
+      <p>
+        Notre boutique ElectroShop est spécialisée dans la vente de produits
+        technologiques modernes et de qualité. Nous proposons une large gamme
+        d’articles tels que des smartphones, ordinateurs portables, tablettes,
+        écouteurs, et accessoires électroniques adaptés à tous les besoins.
+        Notre objectif est de rendre la technologie accessible à tous, en
+        offrant des produits fiables à des prix compétitifs. Chez ElectroShop,
+        nous mettons un point d’honneur à offrir un service client rapide et
+        professionnel, ainsi qu’une expérience d’achat simple et agréable. Que
+        vous soyez passionné de nouvelles technologies ou à la recherche d’un
+        appareil pratique pour le quotidien, vous trouverez tout ce qu’il vous
+        faut chez ElectroShop, votre partenaire électronique de confiance.
+      </p>
+    </section>
+
+    <!-- ✅ Liste non ordonnée -->
+    <div class="liste-section">
+      <h3>Nos avantages</h3>
+      <ul class="avantages">
+        <li>Large choix de produits électroniques</li>
+        <li>Livraison rapide partout en Tunisie</li>
+        <li>Service client disponible 7j/7</li>
+        <li>Paiement sécurisé en ligne</li>
+      </ul>
+
+      <!-- ✅ Liste ordonnée -->
+      <h3>Comment commander ?</h3>
+      <!-- ✅ Style Inline -->
+      <ol style="padding-left: 20px; color: #333;">
+        <li>Parcourez notre catalogue de produits</li>
+        <li>Ajoutez les articles souhaités au panier</li>
+        <li>Renseignez vos informations de livraison</li>
+        <li>Confirmez votre commande</li>
+      </ol>
+
+      <!-- ✅ Liste de définition -->
+      <h3>Glossaire</h3>
+      <dl>
+        <dt>Livraison express</dt>
+        <dd>Livraison effectuée sous 24h ouvrables.</dd>
+        <dt>Garantie constructeur</dt>
+        <dd>Garantie fournie directement par le fabricant.</dd>
+      </dl>
+    </div>
+
+    <!-- ✅ Tableau -->
+    <section>
+      <h2>Grille tarifaire de livraison</h2>
+      <table class="tarifs">
+        <thead>
+          <tr><th>Zone</th><th>Délai</th><th>Tarif</th><th>Gratuit dès</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Tunis</td><td>24h</td><td>5 DT</td><td>100 DT</td></tr>
+          <tr><td>Grandes villes</td><td>48h</td><td>8 DT</td><td>150 DT</td></tr>
+          <tr><td>Régions éloignées</td><td>3–5 jours</td><td>12 DT</td><td>200 DT</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="produits">
+      <div class="produit">
+        <img src="image/produit1.jpg" />
+        <p>manette</p>
+        <h5>Promotion -30%</h5>
+      </div>
+
+      <div class="produit">
+        <img src="image/produit2.jpg" />
+        <p>Headphone</p>
+        <h5>Promotion -20%</h5>
+      </div>
+
+      <div class="produit">
+        <img src="image/produit3.jpg" />
+        <p>Air Pods</p>
+        <h5>Promotion -10%</h5>
+      </div>
+      <div class="produit">
+        <img src="image/produit4.jpg" />
+        <p>Nintendo Switch Console</p>
+        <h5>Promotion -30%</h5>
+      </div>
+
+      <div class="produit">
+        <img src="image/produit5.jpg" />
+        <p>Play station 5</p>
+        <h5>Promotion -50%</h5>
+      </div>
+
+      <div class="produit">
+        <img src="image/produit6.jpg" />
+        <p>Mac book</p>
+        <h5>Promotion -70%</h5>
+      </div>
+      <div class="produit">
+        <img src="image/produit7.jpg" />
+        <p>Caméra</p>
+        <h5>Promotion -90%</h5>
+      </div>
+
+      <div class="produit">
+        <img src="image/produit8.jpg" />
+        <p>MIC pour Iphone 15</p>
+        <h5>Promotion -40%</h5>
+      </div>
+
+      <div class="produit">
+        <img src="image/produit9.jpg" />
+        <p>Ring Light</p>
+        <h5>Promotion -80%</h5>
+      </div>
+      <div class="produit">
+        <img src="image/produit10.jpg" />
+        <p>Keyboard</p>
+        <h5>Promotion -30%</h5>
+      </div>
+
+      <div class="produit">
+        <img src="image/produit11.jpg" />
+        <p>Redragon Gaming Mouse</p>
+        <h5>Promotion -20%</h5>
+      </div>
+
+      <div class="produit">
+        <img src="image/produit12.jpg" />
+        <p>Casque Gaming</p>
+        <h5>Promotion -10%</h5>
+      </div>
+    </section>
+    <footer>
+      <p>© 2025 Mini Boutique. Tous droits réservés.</p>
+    </footer>
+    <!-- ✅ JavaScript externe -->
+    <script src="script.js"></script>
+  </body>
+</html>

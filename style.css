@@ -1,0 +1,132 @@
+p {
+  font-style: oblique;
+  font-size: x-large;
+}
+h5 {
+  color: rgba(207, 49, 49, 0.74);
+}
+li {
+  display: inline-block;
+  margin: 0 15px;
+  color: #f8f9fa;
+}
+ul {
+  text-align: center;
+}
+header {
+  background-color: #007bff;
+  color: whitesmoke;
+}
+h1 {
+  text-align: center;
+}
+footer {
+  background-color: #007bff;
+  color: #e0f0ff;
+  text-align: center;
+}
+body {
+  background: linear-gradient(135deg, #e0f0ff, #ffffff);
+  color: #222;
+  line-height: 1.6;
+}
+section {
+  text-align: center;
+  padding: 40px 20px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+.produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+.produit {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.produit:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.produit img {
+  width: 100%;
+  height: 130px;
+  border-radius: 8px;
+}
+
+.produit p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.produit button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 7px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.produit button:hover {
+  background-color: #0056b3;
+}
+h3 {
+  text-align: center;
+}
+fieldset {
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 320px;
+  margin: 20px auto;
+}
+
+legend {
+  font-weight: bold;
+  color: #0055aa;
+  font-size: 1.2em;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 7px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+img {
+  width: 40px;
+  height: 40px;
+}
+#logo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 10px auto;
+  display: block;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+#logo:hover {
+  transform: scale(1.1);
+}
